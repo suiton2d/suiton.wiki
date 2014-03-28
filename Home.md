@@ -1,5 +1,6 @@
 1. [[Design Overview|Design Overview]]
 2. [[Available Components|Available Components]]
+3. [[Contribute|Contribute]]
 
 ### Purpose
 Nebula2D is an open source, cross-platform, 2D game engine. In the current market, there doesn’t exist a very wide selection of 2D game engines and those that do exist, either target one platform or require a lot of capital to get started. There are some 3D Game Engines, such as the Unity engine, that can be modified to develop 2D games, however the interfaces become clunky at best and the workflow is still not fantastic. Nebula2D (from here on referred to as “N2D” or “n2d”) aims to create an easy to use interface for developers to create their games with the least amount of work possible, while retaining the “power” given to them by low-level APIs.
