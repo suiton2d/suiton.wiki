@@ -5,7 +5,7 @@ N2D provides a number of component types. While the list is finite, and absolute
 * **TileMapRenderer** - A TileMapRenderer renders a tile map. A tile map is just a collection of coordinates, that each map to specific coordinates in an image. Tile maps are used to render things like envrionments, or backgrounds, where the images would be too large to render as a single image.
 
 ### Audio
-* **MusicSource** - A MusicSource component handles the playback of game music. MusicSource components will _streams_ the music from disk. That is, instead of loading the entire file into memory, it will load it in chunks and play it back as it loads each chunk. This is meant to be used for large, lengthy audio tracks, as it is slower, but saves memory.
+* **MusicSource** - A MusicSource component handles the playback of game music. MusicSource components will _stream_ the music from disk. That is, instead of loading the entire file into memory, it will load it in chunks and play it back as it loads each chunk. This is meant to be used for large, lengthy audio tracks, as it is slower, but saves memory.
 * **SoundEffectSource** - A SoundEffectSource component handles the playback of game sfx, such as sword slashing, player jumping, enemy dying, etc... SoundEffectSource components are _sampled_ from disk. That is, when the scene is loaded, the entire sound file is loaded into memory. This is to be used for short audio tracks, as playback is much faster, if you tried to sample a large file, would take up a lot of memory.
 
 ### Physics
