@@ -1,7 +1,9 @@
 Thank you for wanting to contribute to Nebula2D! Before you get started, there are a few things you need to know.
 
+[[Steering Committee Charter|Steering Committee Charter]]
+
 ## Branches
-There are two branches: _master_ and _development_. The _master_ branch contains the current stable version of Nebula2D. The _development_ branch is a staging branch used for final testing before merging with the _master_ branch.
+There are two branches: _master_ and _development_. The _master_ branch contains the current stable version of Nebula2D. The _development_ branch is a staging branch used for final testing before merging with the _master_ branch as determined by the Steering Committee.
 
 ### Github flow
 1. Fork Nebula2D using the **Fork** button on Github
