@@ -14,4 +14,5 @@ The physics system design is still being tweaked, but will ultimately make use o
 ### Networking
 N2D will provide networking APIs, but the specifics have yet to be determined.
 
+### Custom game logic
 Aside from the above components that have predefined functionality, N2D also provides a more abstract and extensible component called **Behavior**. This component uses user-created javascript files to provide its functionality. Behavior components are used to provide game specific logic to your GameObjects. See the section on [[Scripting|Scripting]] for more information.
