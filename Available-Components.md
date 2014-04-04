@@ -1,4 +1,4 @@
-N2D provides a number of component types. While the list is finite, and absolute, this doesn't mean that it is necessarily limited. To start, let's take a look at the various components that N2D supports:
+N2D provides a number of component types. While the list is finite, this doesn't mean that it is necessarily limited. To start, let's take a look at the various components that N2D supports:
 
 ### Rendering
 * **SpriteRenderer** - A SpriteRenderer renders a single sprite on the screen. Sprites can be either static images or animated using a key-frame animation. Examples of entities that might be rendered with a SpriteRenderer are a player character, a NPC, world props, loot, etc...
