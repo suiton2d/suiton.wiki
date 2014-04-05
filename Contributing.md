@@ -7,7 +7,7 @@ There are two branches: _master_ and _development_. The _master_ branch contains
 1. Fork Nebula2D using the **Fork** button on Github
 2. Clone your Nebula2D fork to your computer using Git.
 3. Check out the _development_ branch from the Git command line: ```git checkout development```.
-4. Add an upstream remote: ```git remote add upstream https://github.com/jonbonazza/nebula2d.git```.
+4. Add an upstream remote: ```git remote add upstream https://github.com/nebula2d/nebula2d.git```.
 
 You may use any number of branches you wish inside of your development fork.
 
