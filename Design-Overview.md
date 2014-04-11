@@ -17,3 +17,22 @@ If you notice, some of the nodes in the example scene graph above have the same 
 
 N2D's CBES is relatively simple, but can take some time getting used to, especially if you are coming from a more traditional OOP background, but once you master it, the possibilities are endless, and the paths to get there are shorter.
 
+### The game loop
+Currently, there are no physics to be calculated, so the game loop is very simplistic. When a scene is entered, the scene graph is traversed, calling the _start()_ method for each node. This event happens exactly once at the beginning of each scene, so if the scene is changed, it will happen again for the new scene. If the game only has one scene, then it will only happen once the entire game. This event is used to further initialize components. After the start phase, main execution of the scene begins. For the duration of the scene, the game loop will repeatedly updated the scene graph (by updating each of the nodes, recursively) and then render the scene graph (by rendering any nodes that contain a renderable component. In pseudo code, this would look something like:
+
+```
+while in scene:
+    update()
+    draw()
+end
+```
+
+### Assets and asset loading
+
+Out of the box, N2D features support for 3 basic asset types:
+
+* **Images** - These can be static sprites, sprite sheets, tile maps, etc...
+* **Audio** - N2D has audio support for WAV, MP3, and OGG audio files.
+* **Scripts** - N2D uses javascript files for game logic.
+
+Because these assets can be rather large in size, and there can be no guarantee on the number of assets either, they can't just all be loaded into memory at once. Instead, assets are loaded on a scene-by-scene basis. Whenever a game starts, the assets for the first scene are loaded into memory. Then, whenever the scene is to be changed, first, the current scene's assets are unloaded from memory. Then the current scene index is updated in the _SceneManager_. Lastly, the new scene's assets are loaded into memory. Once the new assets are loaded, the scene begins execution.
