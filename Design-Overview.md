@@ -15,7 +15,7 @@ N2D's CBES is extremely flexible, yet concise and simple to understand. In the e
 
 This tree is known as a _scene graph_.
 
-If you notice, some of the nodes in the example scene graph above have the same name. This is because the name of each node **must only be unique for its parent node**.
+If you notice, some of the nodes in the example scene graph above have the same name. This is because the name of each node **must only be unique for its parent node**. The only exception to this is that All GameObjects, regardless of their parent, must have a name unique to their **Layer**.
 
 N2D's CBES is relatively simple, but can take some time getting used to, especially if you are coming from a more traditional OOP background, but once you master it, the possibilities are endless, and the paths to get there are shorter.
 
