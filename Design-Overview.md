@@ -20,13 +20,16 @@ If you notice, some of the nodes in the example scene graph above have the same 
 N2D's CBES is relatively simple, but can take some time getting used to, especially if you are coming from a more traditional OOP background, but once you master it, the possibilities are endless, and the paths to get there are shorter.
 
 ### The game loop
-Currently, there are no physics to be calculated, so the game loop is very simplistic. When a scene is entered, the scene graph is traversed, calling the _start()_ method for each node. This event happens exactly once at the beginning of each scene, so if the scene is changed, it will happen again for the new scene. If the game only has one scene, then it will only happen once the entire game. This event is used to further initialize components. After the start phase, main execution of the scene begins. For the duration of the scene, the game loop will repeatedly updated the scene graph (by updating each of the nodes, recursively) and then render the scene graph (by rendering any nodes that contain a renderable component. In pseudo code, this would look something like:
+When a scene is entered, the scene graph is traversed, calling the _start()_ method for each node. This event happens exactly once at the beginning of each scene, so if the scene is changed, it will happen again for the new scene. If the game only has one scene, then it will only happen once the entire game. This event is used to further initialize components. After the start phase, main execution of the scene begins. For the duration of the scene, the game loop will repeatedly updated the scene graph (by updating each of the nodes, recursively) and then render the scene graph (by rendering any nodes that contain a _Renderable_ component. After all components are rendered, the last step in the game loop executes--physics integration. Physics integration is handled by Box2D, so all we need to do is step the physics and Box2D will take care of the rest. After a scene is exited (For example, when the scene is changed), the _finish()_ callback is called for all Components in the scene. This allows us to take care of any last minute cleanup before leaving the scene. In pseudo code, this would look something like:
 
 ```
+start()
 while in scene:
     update()
     draw()
+    integrate()
 end
+finish()
 ```
 
 ### Assets and asset loading
