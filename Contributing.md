@@ -11,9 +11,9 @@ There are two branches: _master_ and _development_. The _master_ branch contains
 
 You may use any number of branches you wish inside of your development fork.
 
-To pull changes from from the jonbonazza/nebula2d _development_ branch into your development fork: ```git pull upstream development```.
+To pull changes from from the nebula2d/nebula2d _development_ branch into your development fork: ```git pull upstream development```.
 
-To submit your changes back to the jonbonazza/nebula2d _development_ branch, use the **Pull Request** page from Github to make a request from your fork into the development branch.
+To submit your changes back to the nebula2d/nebula2d _development_ branch, use the **Pull Request** page from Github to make a request from your fork into the development branch.
 
 ## Code style guidelines
 The [Java Coding Conventions](http://www.scribd.com/doc/15884743/Java-Coding-Style-by-Achut-Reddy) is to be referred to in order to help maintain consistency throughout the Nebula2D codebase.
