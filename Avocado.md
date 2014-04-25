@@ -1,0 +1,1 @@
+Avocado is N2D's custom javascript editor. Avocado uses the [RSyntaxTextArea project](http://fifesoft.com/rsyntaxtextarea/) to handle the rendering of text and most of the bells and whistles, such as auto completion.
