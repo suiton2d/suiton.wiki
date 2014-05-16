@@ -11,17 +11,19 @@ N2D provides a number of component types. While the list is finite, this doesn't
 ### Physics
 
 **The RigidBody component**
-The physics system uses Box2D for 2d rigid body physics and collision detection. Adding a RigidBody component to a GameObject will make it succumb to physical forces such as gravity and friction. If a GameObject has an attached RigidBody component, all movement should be done by adding forces or impulses. Updating the position of a GameObject with a RigidBody component attached will result in unexpected behavior. RigidBodies can be set to kinematic, which means it moves under simulation according to its velocity and is unaffected by outside forces. kinematic bodies **do not** collide with other kinematic bodies or Colliders--that is, they will only collide with non-kinematic RigidBodies. 
+
+The physics system uses Box2D for 2d rigid body physics and collision detection. Adding a RigidBody component to a GameObject will make it succumb to physical forces such as gravity and friction. If a GameObject has an attached RigidBody component, all movement should be done by adding forces or impulses. Manually updating the position of a GameObject with a RigidBody component attached will result in unexpected behavior. RigidBodies can be set to kinematic, which means it moves under simulation according to its velocity and is unaffected by outside forces. kinematic bodies **do not** collide with other kinematic bodies or Colliders--that is, they will only collide with non-kinematic RigidBodies. 
 
 **Collider components**
+
 Sometimes, you want collision detection and nothing else--no physics simulation or velocity. For these situations, we have Colliders. Colliders are used for things like ground, switches, etc.. things that do not move. Currently, N2D has support for two different Colliders--BoxCollider and CircleCollider. A BoxCollider uses a bounding box, centered on the GameObject, as its collision shape (more on shapes shortly) and a CircleCollider uses a circle centered on its GameObject as its collision shape.
 
 Colliders also have the unique ability to act as sensors. A sensor will receive collision events, but will not react. Normally, when a collision occurs, the two bodies will stop, bounce, etc.., but a sensor will act like nothing happened.
 
-It its important to note that Colliders **do not** collide with other Colliders or kinematic RigidBodies--that is, they will only collide with non-kinematic RigidBodies.
+It is important to note that Colliders **do not** collide with other Colliders or kinematic RigidBodies--that is, they will only collide with non-kinematic RigidBodies.
 
 **Collision shapes**
-Collision shapes are what determine how (and if) collisions for a body are processed. Currently, N2D has support for two different collision shapes: BoundingBox and Circle. Both RigidBodies and Colliders require a collision shape in order for collisions to be processed. Each collider has its own inherent collision shape--BoxCollider uses a BoundingBox, while CircleCollider uses a Circle. RigidBodies, on the other hand, can have any collision shape, or even no collision shape at all. 
+Collision shapes are what determine how (and if) collisions for a body are processed. Currently, N2D has support for two different collision shapes: BoundingBox and Circle. Both RigidBodies and Colliders require a collision shape in order for collisions to be processed.
 
 Collision shapes also require a Material that defines their physical properties, such as density, friction, and restitution. These properties will be used to calculate what happens when a collision occurs. For example, a collision shape with a high restitution will bounce.
 
