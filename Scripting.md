@@ -21,3 +21,7 @@ The first thing that you may notice is that there are two functions declared, bu
 * **onCollisionEnd** - Called when a collision event ends, this is the complement to _onCollisionBegin_ and will never occur without a _onCollisionBegin_ having occurred already. The parameters are identical to those of its complement. 
 
 Although these callbacks are the only ones directly used by N2D, you can still create your own variables and functions as well.
+
+So what exactly does the above script do, then?
+
+First, when the scene is started, the GameObject that the Behavior component is attached to will have its rotation set to 90 degrees (Note that normally this would be done in the editor, but there is nothing stopping you from doing it in code as well). Then, every frame the associated GameObject will be moved to the right by 2 * dt units. In order to promote a similar experience across any device, it is preferable to multiply any value being used in a transformation by the delta time as a scaling factor. This allows the game to perform similarly on any machine, regardless of its performance capabilities.
