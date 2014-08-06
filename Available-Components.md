@@ -6,7 +6,7 @@ N2D provides a number of component types. While the list is finite, this doesn't
 
 ### Audio
 * **MusicSource** - A MusicSource component handles the playback of game music. MusicSource components will _stream_ the music from disk. That is, instead of loading the entire file into memory, it will load it in chunks and play it back as it loads each chunk. This is meant to be used for large, lengthy audio tracks, as it is slower, but saves memory.
-* **SoundEffectSource** - A SoundEffectSource component handles the playback of game sfx, such as sword slashing, player jumping, enemy dying, etc... SoundEffectSource components are _sampled_ from disk. That is, when the scene is loaded, the entire sound file is loaded into memory. This is to be used for short audio tracks, as playback is much faster. if you tried to sample a large file, would take up a lot of memory.
+* **SoundEffectSource** - A SoundEffectSource component handles the playback of game sfx, such as sword slashing, player jumping, enemy dying, etc... SoundEffectSource components are _sampled_ from disk. That is, when the scene is loaded, the entire sound file is loaded into memory. This is to be used for short audio tracks, as playback is much faster. if you tried to sample a large file, it would take up a lot of memory.
 
 ### Physics
 
