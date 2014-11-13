@@ -6,13 +6,13 @@ N2D provides a number of component types. While the list is finite, this doesn't
 
 ### Audio
 * **MusicSource** - A MusicSource component handles the playback of game music. MusicSource components will _stream_ the music from disk. That is, instead of loading the entire file into memory, it will load it in chunks and play it back as it loads each chunk. This is meant to be used for large, lengthy audio tracks, as it is slower, but saves memory.
-* **SoundEffectSource** - A SoundEffectSource component handles the playback of game sfx, such as sword slashing, player jumping, enemy dying, etc... SoundEffectSource components are _sampled_ from disk. That is, when the scene is loaded, the entire sound file is loaded into memory. This is to be used for short audio tracks, as playback is much faster. if you tried to sample a large file, it would take up a lot of memory.
+* **SoundEffectSource** - A SoundEffectSource component handles the playback of game sfx, such as sword slashing, player jumping, enemy dying, etc... SoundEffectSource components are _sampled_ from disk. That is, when the scene is loaded, the entire sound file is loaded into memory. This is to be used for short audio tracks, as playback is much faster, but if you tried to sample a large file, it would take up a lot of memory.
 
 ### Physics
 
 **The RigidBody component**
 
-The physics system uses Box2D for 2d rigid body physics and collision detection. Adding a RigidBody component to a GameObject will make it succumb to physical forces such as gravity and friction. If a GameObject has an attached RigidBody component, all movement should be done by adding forces or impulses. Manually updating the position of a GameObject with a RigidBody component attached will result in unexpected behavior. RigidBodies can be set to kinematic, which means it moves under simulation according to its velocity and is unaffected by outside forces. kinematic bodies **do not** collide with other kinematic bodies or Colliders--that is, they will only collide with non-kinematic RigidBodies. 
+The physics system uses Box2D for 2d rigid body physics and collision detection. Adding a RigidBody component to a GameObject will make it succumb to physical forces such as gravity and friction. If a GameObject has an attached RigidBody component, all movement should be done by adding forces or impulses. Manually updating the position of a GameObject with a RigidBody component attached will result in unexpected behavior. RigidBodies can be set to kinematic, which means it moves under simulation according to its velocity, but is unaffected by outside forces. kinematic bodies **do not** collide with other kinematic bodies or Colliders--that is, they will only collide with non-kinematic RigidBodies. 
 
 **Collider components**
 
