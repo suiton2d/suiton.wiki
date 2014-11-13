@@ -1,5 +1,5 @@
 ### Scripting Basics
-In N2D, you write your games logic in javascript and attach it to a GameObject using a _Behavior_ component.
+In N2D, you write your game's logic in javascript and attach it to a GameObject using a _Behavior_ component.
 
 To get started, let's look at an example.
 
@@ -14,7 +14,7 @@ function update(me, dt) {
 ```
 
 The first thing that you may notice is that there are two functions declared, but neither of them are ever called. This is because scripting in N2D is done via callbacks. There are currently five callbacks that you can implement:
-* **start** - Called exactly once at the start of the scene. Takes as its only argument a reference to the GameObject that the Behavior is attached to. This  callback is used to perform any last-minute initialization.
+* **start** - Called exactly once at the start of the scene. Takes as its only argument a reference to the GameObject that the Behavior is attached to. This callback is used to perform any last-minute initialization.
 * **update** - Called once per frame. This callback is where the bulk of your logic should reside. It takes as its arguments a reference to the GameObject that the Behavior is attached to and the elapsed time since the last frame.
 * **finish** - Called exactly once at end of a scene. This should be used to perform any last-minute clean up. It takes as its only parameter a reference to the GameObject that the Behavior is attached to.
 * **onCollisionBegin** - Called when either two RigidBody components or a RigidBody and a Collider component collide. It takes two parameters -- each is a reference to one of the members of the collision. This callback is not triggered each frame during a collision, but instead only once when the collision first begins.
