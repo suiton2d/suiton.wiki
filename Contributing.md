@@ -18,4 +18,4 @@ To submit your changes back to the nebula2d/nebula2d _development_ branch, use t
 The [Java Coding Conventions](http://www.scribd.com/doc/15884743/Java-Coding-Style-by-Achut-Reddy) is to be referred to in order to help maintain consistency throughout the Nebula2D codebase.
 
 ## Choosing a task
-The Github Issues page is used to keep track of who is working on what. When management creates issues, they will be assigned to the appropriate person and milestone. If you, as a developer, feel the need to create any issues to help you keep track of your tasks, please create them on your development fork and not on the official repository.
+The Github Issues page is used to keep track of who is working on what. When an issue is created, it will be assigned to the appropriate person and milestone.
