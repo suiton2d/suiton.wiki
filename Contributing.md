@@ -11,5 +11,5 @@ To pull changes from the suiton2d/suiton _master_ branch into your development f
 
 To submit your changes back to the suiton2d/suiton _master_ branch, use the **Pull Request** page from Github to make a request from your fork into the master branch.
 
-## Code style guidelines
+### Code style guidelines
 The [Java Coding Conventions](http://www.scribd.com/doc/15884743/Java-Coding-Style-by-Achut-Reddy) is to be referred to in order to help maintain consistency throughout the Suiton codebase.
