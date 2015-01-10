@@ -1,19 +1,19 @@
 ### Scripting Basics
-In N2D, you write your game's logic in javascript and attach it to a GameObject using a _Behavior_ component.
+In Suiton, you write your game's logic in javascript and attach it to a GameObject using a _Behavior_ component.
 
 To get started, let's look at an example.
 
 ```java
 function start(me) {
-    me.getTransform().setRotation(90);
+    me.setRotation(90);
 }
 
 function update(me, dt) {
-    me.getTransform().translate(2 * dt, 0);
+    me.translate(2 * dt, 0);
 }
 ```
 
-The first thing that you may notice is that there are two functions declared, but neither of them are ever called. This is because scripting in N2D is done via callbacks. There are currently five callbacks that you can implement:
+The first thing that you may notice is that there are two functions declared, but neither of them are ever called. This is because scripting in Suiton is done via callbacks. There are currently five callbacks that you can implement:
 * **start** - Called exactly once at the start of the scene. Takes as its only argument a reference to the GameObject that the Behavior is attached to. This callback is used to perform any last-minute initialization.
 * **update** - Called once per frame. This callback is where the bulk of your logic should reside. It takes as its arguments a reference to the GameObject that the Behavior is attached to and the elapsed time since the last frame.
 * **finish** - Called exactly once at end of a scene. This should be used to perform any last-minute clean up. It takes as its only parameter a reference to the GameObject that the Behavior is attached to.
