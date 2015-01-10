@@ -1,21 +1,15 @@
-Thank you for wanting to contribute to Nebula2D! Before you get started, there are a few things you need to know.
-
-## Branches
-There are two branches: _master_ and _development_. The _master_ branch contains the current stable version of Nebula2D. The _development_ branch is a staging branch used for final testing before merging with the _master_ branch as determined by the Maintainer(s).
+Thank you for wanting to contribute to Suiton! Before you get started, there are a few things you need to know.
 
 ### Github flow
-1. Fork Nebula2D using the **Fork** button on Github
-2. Clone your Nebula2D fork to your computer using Git.
-4. Add an upstream remote: ```git remote add upstream https://github.com/nebula2d/nebula2d.git```.
+1. Fork Suiton using the **Fork** button on Github.
+2. Clone your Suiton fork to your computer using Git.
+4. Add an upstream remote: ```git remote add upstream https://github.com/suiton2d/suiton.git```.
 
 You may use any number of branches you wish inside of your development fork.
 
-To pull changes from the nebula2d/nebula2d _development_ branch into your development fork: ```git pull upstream development```.
+To pull changes from the suiton2d/suiton _master_ branch into your development fork: ```git pull upstream development```.
 
-To submit your changes back to the nebula2d/nebula2d _development_ branch, use the **Pull Request** page from Github to make a request from your fork into the development branch.
+To submit your changes back to the suiton2d/suiton _master_ branch, use the **Pull Request** page from Github to make a request from your fork into the master branch.
 
 ## Code style guidelines
-The [Java Coding Conventions](http://www.scribd.com/doc/15884743/Java-Coding-Style-by-Achut-Reddy) is to be referred to in order to help maintain consistency throughout the Nebula2D codebase.
-
-## Choosing a task
-The Github Issues page is used to keep track of who is working on what. When an issue is created, it will be assigned to the appropriate person and milestone.
+The [Java Coding Conventions](http://www.scribd.com/doc/15884743/Java-Coding-Style-by-Achut-Reddy) is to be referred to in order to help maintain consistency throughout the Suiton codebase.
